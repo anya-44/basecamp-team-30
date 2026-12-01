@@ -45,6 +45,8 @@ pyproj==3.8.0
 python-dateutil==4.0.0
 pyzmq==27.3.0
 requests==2.34.2
+scipy==1.18.1
+seaborn==0.13.2
 shapely==2.2.0
 stack-data==0.6.3
 tornado==6.6.1
