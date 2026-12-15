@@ -1,0 +1,17 @@
+{
+  "deprivation_url": "https://assets.publishing.service.gov.uk/media/691ded56d140bbbaa59a2a7d/File_7_IoD2025_All_Ranks_Scores_Deciles_Population_Denominators.csv",
+  "deprivation_page": "https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025",
+  "imd_sha256": "b1b716aa2e476449f987b9de3e08255b4794eabfd270626de5de18b2f5eff3ef",
+  "imd_school_match": "1672/1672 exact LSOA2021 codes; all LAD codes agree",
+  "central_reference": "Fixed approximate central-London reference in EPSG:27700: (530000,180400); used only as a covariate, not an authoritative boundary.",
+  "major_road_definition": [
+    "Motorway",
+    "A Road",
+    "A Road Primary",
+    "B Road"
+  ],
+  "calming_survey_dates": [
+    "2017-01-06",
+    "2018-08-21"
+  ]
+}

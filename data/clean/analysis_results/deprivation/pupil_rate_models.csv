@@ -1,0 +1,5 @@
+radius_m,term,schools,rr,ci_low,ci_high,exposure_offset,formula
+400,C(group)[T.5],1672,2.5495652574751326,1.7329137398746775,3.751071304099841,log_pupils,"nearest_school_collisions ~ C(group) + C(borough_code) + bs(log_road, df=3) + bs(central_km, df=3) + major10 + calming3 + speed20_10"
+400,idaci10,1672,1.1813536976980248,1.1017724606465635,1.2666831028303296,log_pupils,"nearest_school_collisions ~ idaci10 + C(borough_code) + bs(log_road, df=3) + bs(central_km, df=3) + major10 + calming3 + speed20_10"
+200,C(group)[T.5],1672,2.6151999178569847,1.6609228265206508,4.117753396577902,log_pupils,"nearest_school_collisions ~ C(group) + C(borough_code) + bs(log_road, df=3) + bs(central_km, df=3) + major10 + calming3 + speed20_10"
+200,idaci10,1672,1.1866657570883912,1.0996841557204962,1.280527332980941,log_pupils,"nearest_school_collisions ~ idaci10 + C(borough_code) + bs(log_road, df=3) + bs(central_km, df=3) + major10 + calming3 + speed20_10"

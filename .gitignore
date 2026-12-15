@@ -1,6 +1,44 @@
 data/raw/digimap/
 data/clean/digimap/
+
+# Keep legacy output locations ignored when running older notebook versions.
+data/clean/schools_combined.csv
+data/clean/schools_clean_with_pupils.csv
+data/clean/schools_with_no_pupils_clean.csv
+data/clean/schools_combined_with_pupils.csv
+data/clean/schools_collision_periods.csv
+data/clean/schools_[0-9]*m.csv
+**/results/schools_*m_analysis.csv
+**/results/matched_pairs_*.csv
+**/results/calming_rebuild_differences_*.csv
+**/road_environment_results/audit_examples.csv
+**/prediction_results/**/predictions_*.csv
+**/prediction_results/**/held_out_predictions_*.csv
 .venv/
 .DS_Store
 .ipynb_checkpoints/
+__pycache__/
+kernel-ipc-*
 cache/
+
+# Older notebook runs may still write intermediate CSVs to the former paths.
+data/clean/child_ped_casualties_clean.csv
+data/clean/child_ped_collisions_2012_2019_clean.csv
+data/clean/child_ped_collisions_2020_clean.csv
+data/clean/radius_comparison_*.csv
+data/clean/supplied_data_*_comparison.csv
+data/clean/analysis_results/*/*
+!data/clean/analysis_results/calming/headline_comparisons.csv
+!data/clean/analysis_results/calming/showcase_calming_plot_values.csv
+!data/clean/analysis_results/calming/showcase_traffic_plot_values.csv
+!data/clean/analysis_results/calming/provenance.json
+!data/clean/analysis_results/grouped/presentation_table_200m.csv
+!data/clean/analysis_results/grouped/presentation_table_400m.csv
+!data/clean/analysis_results/deprivation/group_summary.csv
+!data/clean/analysis_results/deprivation/pupil_rate_models.csv
+!data/clean/analysis_results/deprivation/07_deprivation_by_calming_and_speed.csv
+!data/clean/analysis_results/road_environment/network_comparisons.csv
+
+# Full DfT STATS19 history (1-1.5 GB each): too large for git, read in chunks
+data/raw/dft-road-casualty-statistics-collision-1979-latest-published-year.csv
+data/raw/dft-road-casualty-statistics-casualty-1979-latest-published-year.csv
