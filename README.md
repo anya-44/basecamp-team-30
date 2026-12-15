@@ -16,13 +16,17 @@ Start with the [final showcase presentation](presentation/The%20Deprivation%20Ga
 
 - [Initial traffic calming](notebooks/visualisation/traffic_calming.ipynb), [20 mph coverage](notebooks/visualisation/speed_limits.ipynb) and [traffic counts](notebooks/visualisation/traffic_counts_v2.ipynb).
 - [Follow-up analysis guide](logs/analysis_methods.md). Start here for the four-panel deprivation result, the adjusted estimates and the major-road finding.
-- [Cleaning and analysis decisions](logs) and [source data](data). Restricted Ordnance Survey geometry and combined school-level tables are kept locally in the ignored Digimap folders. The exported slides use figures and aggregate results.
+- [Cleaning and analysis decisions](logs) and [source data available on GitHub](data).
 
-The analysis notebooks show how to rebuild the tables and charts. Rebuilding the spatial joins requires the local licensed OS road file and the combined school-level tables in `data/clean/digimap/`. The final presentation can be viewed directly.
+## Data access and reproduction
 
-## Data files
+We used Ordnance Survey road-link geometry and speed-limit data accessed through Digimap. The educational licence restricts redistribution of the downloaded road data, so we keep those files out of the GitHub repository. We also keep the combined school-level tables local because they include road measures derived from those files. [Digimap’s Ordnance Survey Educational User Licence](https://digimap.edina.ac.uk/help/copyright-and-licensing/ngd_eula/)
 
-The repo keeps the source datasets used for the final analysis and the [summary tables behind the showcase](data/clean/analysis_results). The three combined school-level files are local in `data/clean/digimap/`.
+Anyone browsing the repository can open the final presentation, view the figures and check the [aggregate tables behind the showcase](data/clean/analysis_results). Rebuilding the spatial joins requires licensed access to the original road data.
+
+### Combined files kept locally
+
+Our local project copies contain these three files in the Git-ignored `data/clean/digimap/` folder. They are listed here so readers can see what each analysis uses.
 
 | Local file | Contents |
 |---|---|
