@@ -18,6 +18,11 @@ Start with the [final showcase presentation](presentation/The%20Deprivation%20Ga
 - [Follow-up analysis guide](logs/analysis_methods.md). Start here for the four-panel deprivation result, the adjusted estimates and the major-road finding.
 - [Cleaning and analysis decisions](logs) and [source data available on GitHub](data).
 
+## AI Use
+- Finding datasets
+- Refining slides
+- Help with coding beyond the material covered in the Project Labs sessions
+
 ## Data access and reproduction
 
 We used Ordnance Survey road-link geometry and speed-limit data accessed through Digimap. The educational licence restricts redistribution of the downloaded road data, so we keep those files out of the GitHub repository. We also keep the combined school-level tables local because they include road measures derived from those files. [Digimap’s Ordnance Survey Educational User Licence](https://digimap.edina.ac.uk/help/copyright-and-licensing/ngd_eula/)
